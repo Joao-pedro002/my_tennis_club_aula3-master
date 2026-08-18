@@ -1,0 +1,29 @@
+{% extends "master.html"%}
+
+{%block title%}
+- Atualizando Member
+{% endblock %}
+
+{% block content %}
+
+<div class="card mt-2">
+
+    <div class="card-header">
+        Atualizando Membro
+    </div>
+    <div class="card-body">
+
+        <form action="updaterecord/{{ mymember.id}}" method="post">
+            {% csrf_token %}
+            First name:<br>
+            <input name="first" value="{{mymember.firstname}}">
+            <br></br>
+            Last name:<br>
+            <input name="last" value="{{mymember.lastname}}">
+            <br></br>
+            <input type="submit" value="Submit">
+        </form>
+            <p><a href="/members">Voltar</a></p>
+        </div>
+    </div>
+{% endblock %}

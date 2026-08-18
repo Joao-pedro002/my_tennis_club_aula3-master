@@ -1,0 +1,28 @@
+{% extends "master.html"%}
+
+{%block title%}
+- Novo mymember.joined_date
+{% endblock %}
+
+{% block content %}
+
+<div class="card mt-2">
+
+    <div class="card-header">
+        Novo Membro
+    </div>
+    <div class="card-body">
+
+        <form action="addrecord/" method="post">
+            {% csrf_token %}
+
+            First name:<br>
+            <input Name="first">
+            <br></br>
+            Last name:<br>
+            <input name="last">
+            <br></br>
+            <input type="submit">Voltar</a></a><br>
+        </div>
+    </div>
+{% endblock %}
